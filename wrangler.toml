@@ -3,7 +3,7 @@ main = "_worker.js"
 compatibility_date = "2026-01-20"
 
 [vars]
-u = "c8a09967-a8ee-40df-b2f2-c90e7e59625a"
+u = "1d62e89f-1911-4013-a63f-c5b9aad7cbef"
 
 [[kv_namespaces]]
 binding = "C"
