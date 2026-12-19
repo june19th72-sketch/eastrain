@@ -1,0 +1,12 @@
+name = "eastrain"
+main = "_worker.js"
+compatibility_date = "2026-01-20"
+
+[vars]
+u = "c8a09967-a8ee-40df-b2f2-c90e7e59625a"
+
+[[kv_namespaces]]
+binding = "C"
+id = "ede668861a2c4eb8bcf9ff1daa5dd04c"
+
+[previews]
